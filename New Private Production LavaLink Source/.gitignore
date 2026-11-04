@@ -1,0 +1,41 @@
+# .gitignore — BAAZ Private Production Lavalink
+
+# --- Build / runtime artifacts ---
+*.jar
+*.class
+*.war
+*.ear
+
+# --- Lavalink runtime ---
+Lavalink.jar
+plugins/*.jar
+logs/
+*.log
+heapdump.hprof
+*.hprof
+
+# --- Configuration secrets (never commit real config) ---
+application.yml
+application-prod.yml
+*.env
+.env
+.env.*
+secrets.yml
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- Misc ---
+target/
+bin/
+tmp/
+temp/

@@ -1,0 +1,2122 @@
+﻿assets
+no_bg.png
+docs
+dual-command-guide.md
+fonts
+notoemoji-bold.ttf
+olympus-bot-main
+olympus-bot-main
+cogs
+antinuke
+extra events (unused)
+antiemocr.py
+antiemodl.py
+antiemoup.py
+antisticker.py
+antiunban.py
+anti_member_update.py
+antiban.py
+antibotadd.py
+antichcr.py
+antichdl.py
+antichup.py
+antieveryone.py
+antiguild.py
+antiIntegration.py
+antikick.py
+antiprune.py
+antirlcr.py
+antirldl.py
+antirlup.py
+antiwebhook.py
+antiwebhookcr.py
+antiwebhookdl.py
+automod
+anti_emoji_spam.py
+anti_invites.py
+anti_mass_mention.py
+anticaps.py
+antilink.py
+antispam.py
+commands
+afk.py
+anti_unwl.py
+anti_wl.py
+antinuke.py
+automod.py
+autoreact.py
+autoresponder.py
+autorole.py
+blackjack.py
+blacklist.py
+block.py
+customrole.py
+Embed.py
+emergency.py
+extra.py
+extraown.py
+filters.py
+fun.py
+Games.py
+general.py
+giveaway.py
+help.py
+ignore.py
+imagine.py
+Invc.py
+map.py
+Media.py
+music.py
+nightmode.py
+notify.py
+np.py
+owner.py
+owner2.py
+ship.py
+slots.py
+stats.py
+status.py
+steal.py
+timer.py
+voice.py
+welcome.py
+events
+auto.py
+autoblacklist.py
+autoreact.py
+autorole.py
+Errors.py
+greet2.py
+mention.py
+on_guild.py
+react.py
+moderation
+ban.py
+hide.py
+kick.py
+lock.py
+message.py
+moderation.py
+role.py
+snipe.py
+timeout.py
+topcheck.py
+unban.py
+unhide.py
+unlock.py
+unmute.py
+warn.py
+olympus
+antinuke.py
+automod.py
+extra.py
+fun.py
+games.py
+general.py
+giveaway.py
+ignore.py
+moderation.py
+music.py
+server.py
+voice.py
+welcome.py
+__init__.py
+core
+__init__.py
+Cog.py
+Context.py
+Olympus.py
+data
+cards
+10C.png
+10D.png
+10H.png
+10S.png
+2C.png
+2D.png
+2H.png
+2S.png
+3C.png
+3D.png
+3H.png
+3S.png
+4C.png
+4D.png
+4H.png
+4S.png
+5C.png
+5D.png
+5H.png
+5S.png
+6C.png
+6D.png
+6H.png
+6S.png
+7C.png
+7D.png
+7H.png
+7S.png
+8C.png
+8D.png
+8H.png
+8S.png
+9C.png
+9D.png
+9H.png
+9S.png
+AC.png
+aces.png
+AD.png
+AH.png
+AS.png
+JC.png
+JD.png
+JH.png
+JS.png
+KC.png
+KD.png
+KH.png
+KS.png
+QC.png
+QD.png
+QH.png
+QS.png
+red_back.png
+table.png
+pictures
+album_image.png
+mydog.jpg
+player.png
+slot-face.png
+slot-reel.png
+spotify.png
+spotify_card_output.png
+table.png
+ship
+font.ttf
+Template.png
+tmp_ship.png
+Tmpl_fill.png
+db
+_db.py
+afk.db
+anti.db
+automod.db
+autoreact.db
+autoresponder.db
+autorole.db
+badges.db
+block.db
+blword.db
+cache.db
+customrole.db
+emergency.db
+giveaways.db
+ignore.db
+invc.db
+media.db
+nightmode.db
+notify.db
+np.db
+prefix.db
+stats.db
+topcheck.db
+warn.db
+welcome.db
+games
+assets
+2048-emoji-asset-examples
+0.png
+1024.png
+128.png
+16.png
+2.png
+2048.png
+256.png
+32.png
+4.png
+4096.png
+512.png
+64.png
+8.png
+8192.png
+country-data
+Afghanistan.png
+Albania.png
+Algeria.png
+American Samoa.png
+Andorra.png
+Angola.png
+Anguilla.png
+Antarctica.png
+Antigua and Barbuda.png
+Argentina.png
+Armenia.png
+Aruba.png
+Australia.png
+Austria.png
+Azerbaijan.png
+Bahamas.png
+Bahrain.png
+Bangladesh.png
+Barbados.png
+Belarus.png
+Belgium.png
+Belize.png
+Benin.png
+Bermuda.png
+Bhutan.png
+Bolivia.png
+Bosnia.png
+Botswana.png
+Bouvet Island.png
+Brazil.png
+British Indian Ocean Territory.png
+Brunei.png
+Bulgaria.png
+Burkina Faso.png
+Burundi.png
+Cambodia.png
+Cameroon.png
+Canada.png
+Cape Verde.png
+Cayman Islands.png
+Central African Republic.png
+Chad.png
+Chile.png
+China.png
+Christmas Island.png
+Cocos Islands.png
+Colombia.png
+Comoros.png
+Congo.png
+Cook Islands.png
+Costa Rica.png
+Cote D'Ivoire.png
+Croatia.png
+Cuba.png
+Cyprus.png
+Czech Republic.png
+Democratic Republic of Congo.png
+Denmark.png
+Djibouti.png
+Dominica.png
+Dominican Republic.png
+Ecuador.png
+Egypt.png
+El Salvador.png
+Equatorial Guinea.png
+Eritrea.png
+Estonia.png
+Ethiopia.png
+Falkland Islands.png
+Faroe Islands.png
+Fiji.png
+Finland.png
+France.png
+French Guiana.png
+French Polynesia.png
+French Southern Territories.png
+Gabon.png
+Gambia.png
+Georgia.png
+Germany.png
+Ghana.png
+Gibraltar.png
+Greece.png
+Greenland.png
+Grenada.png
+Guadeloupe.png
+Guam.png
+Guatemala.png
+Guinea.png
+Guinea-Bissau.png
+Guyana.png
+Haiti.png
+Heard Island and Mcdonald Islands.png
+Honduras.png
+Hong Kong.png
+Hungary.png
+Iceland.png
+India.png
+Indonesia.png
+Iran.png
+Iraq.png
+Ireland.png
+Israel.png
+Italy.png
+Jamaica.png
+Japan.png
+Jordan.png
+Kazakhstan.png
+Kenya.png
+Kiribati.png
+Kuwait.png
+Kyrgyzstan.png
+Laos.png
+Latvia.png
+Lebanon.png
+Lesotho.png
+Liberia.png
+Libya.png
+Liechtenstein.png
+Lithuania.png
+Luxembourg.png
+Macao.png
+Macedonia.png
+Madagascar.png
+Malawi.png
+Malaysia.png
+Maldives.png
+Mali.png
+Malta.png
+Martinique.png
+Mauritania.png
+Mauritius.png
+Mayotte.png
+Mexico.png
+Moldova.png
+Monaco.png
+Mongolia.png
+Montserrat.png
+Morocco.png
+Mozambique.png
+Myanmar.png
+Namibia.png
+Nauru.png
+Nepal.png
+Netherlands.png
+New Caledonia.png
+New Zealand.png
+Nicaragua.png
+Niger.png
+Nigeria.png
+Niue.png
+Norfolk Island.png
+North Korea.png
+Norway.png
+Oman.png
+Pakistan.png
+Palau.png
+Panama.png
+Papua New Guinea.png
+Paraguay.png
+Peru.png
+Philippines.png
+Pitcairn.png
+Poland.png
+Portugal.png
+Puerto Rico.png
+Qatar.png
+Reunion.png
+Romania.png
+Russia.png
+Rwanda.png
+Samoa.png
+San Marino.png
+Sao Tome and Principe.png
+Saudi Arabia.png
+Senegal.png
+Seychelles.png
+Sierra Leone.png
+Singapore.png
+Slovakia.png
+Slovenia.png
+Solomon Islands.png
+Somalia.png
+South Africa.png
+South Georgia.png
+South Korea.png
+Spain.png
+Sri Lanka.png
+St Helena.png
+St Kitts and Nevis.png
+St Lucia.png
+St Pierre and Miquelon.png
+St Vincent and the Grenadines.png
+Sudan.png
+Suriname.png
+Svalbard and Jan Mayen.png
+Swaziland.png
+Sweden.png
+Switzerland.png
+Syria.png
+Taiwan.png
+Tajikistan.png
+tanzania.png
+Thailand.png
+Timor-Leste.png
+Togo.png
+Tokelau.png
+Tonga.png
+Trinidad and Tobago.png
+Tunisia.png
+Turkey.png
+Turkmenistan.png
+Turks and Caicos Islands.png
+Uganda.png
+Ukraine.png
+United Arab Emirates.png
+United Kingdom.png
+United States.png
+Uruguay.png
+Uzbekistan.png
+Vanuatu.png
+Vatican City.png
+Venezuela.png
+Vietnam.png
+Virgin Islands, British.png
+Virgin Islands, U.S..png
+Wallis and Futuna.png
+Western Sahara.png
+Yemen.png
+Zambia.png
+Zimbabwe.png
+country-flags
+Afghanistan.png
+Åland Islands.png
+Albania.png
+Algeria.png
+American Samoa.png
+Andorra.png
+Angola.png
+Anguilla.png
+Antarctica.png
+Antigua and Barbuda.png
+Argentina.png
+Armenia.png
+Aruba.png
+Australia.png
+Austria.png
+Azerbaijan.png
+Bahamas.png
+Bahrain.png
+Bangladesh.png
+Barbados.png
+Belarus.png
+Belgium.png
+Belize.png
+Benin.png
+Bermuda.png
+Bhutan.png
+Bolivia.png
+Bosnia.png
+Botswana.png
+Bouvet Island.png
+Brazil.png
+British Indian Ocean Territory.png
+Brunei.png
+Bulgaria.png
+Burkina Faso.png
+Burundi.png
+Cambodia.png
+Cameroon.png
+Canada.png
+Cape Verde.png
+Cayman Islands.png
+Central African Republic.png
+Chad.png
+Chile.png
+China.png
+Christmas Island.png
+Cocos.png
+Colombia.png
+Comoros.png
+Congo.png
+Cook Islands.png
+Costa Rica.png
+Cote d'Ivoire.png
+Croatia.png
+Cuba.png
+Curacao.png
+Cyprus.png
+Czech Republic.png
+Democratic Republic of Congo.png
+Denmark.png
+Djibouti.png
+Dominica.png
+Dominican Republic.png
+Ecuador.png
+Egypt.png
+El Salvador.png
+England.png
+Equatorial Guinea.png
+Eritrea.png
+Estonia.png
+Ethiopia.png
+Europe.png
+Falkland Islands.png
+Faroe Islands.png
+Fiji.png
+Finland.png
+France.png
+French Guiana.png
+French Polynesia.png
+French Southern Territories.png
+Gabon.png
+Gambia.png
+Georgia.png
+Germany.png
+Ghana.png
+Gibraltar.png
+Greece.png
+Greenland.png
+Grenada.png
+Guadeloupe.png
+Guam.png
+Guatemala.png
+Guernsey.png
+Guinea.png
+Guinea-Bissau.png
+Guyana.png
+Haiti.png
+Heard Island and McDonald Islands.png
+Honduras.png
+Hong Kong.png
+Hungary.png
+Iceland.png
+India.png
+Indonesia.png
+Iran.png
+Iraq.png
+Ireland.png
+Isle of Man.png
+Israel.png
+Italy.png
+Jamaica.png
+Japan.png
+Jersey.png
+Jordan.png
+Kazakhstan.png
+Kenya.png
+Kiribati.png
+Kosovo.png
+Kuwait.png
+Kyrgyzstan.png
+Laos.png
+Latvia.png
+Lebanon.png
+Lesotho.png
+Liberia.png
+Libya.png
+Liechtenstein.png
+Lithuania.png
+Luxembourg.png
+Macao.png
+Madagascar.png
+Malawi.png
+Malaysia.png
+Maldives.png
+Mali.png
+Malta.png
+Marshall Islands.png
+Martinique.png
+Mauritania.png
+Mauritius.png
+Mayotte.png
+Mexico.png
+Micronesia.png
+Moldova.png
+Monaco.png
+Mongolia.png
+Montenegro.png
+Montserrat.png
+Morocco.png
+Mozambique.png
+Myanmar.png
+Namibia.png
+Nauru.png
+Nepal.png
+Netherlands.png
+New Caledonia.png
+New Zealand.png
+Nicaragua.png
+Niger.png
+Nigeria.png
+Niue.png
+Norfolk Island.png
+North Korea.png
+North Macedonia.png
+Northern Ireland.png
+Northern Mariana Islands.png
+Norway.png
+Oman.png
+Pakistan.png
+Palau.png
+Palestine.png
+Panama.png
+Papua New Guinea.png
+Paraguay.png
+Peru.png
+Philippines.png
+Pitcairn.png
+Poland.png
+Portugal.png
+Puerto Rico.png
+Qatar.png
+Réunion.png
+Romania.png
+Russia.png
+Rwanda.png
+Samoa.png
+San Marino.png
+Sao Tome and Principe.png
+Saudi Arabia.png
+Scotland.png
+Senegal.png
+Serbia.png
+Seychelles.png
+Sierra Leone.png
+Singapore.png
+Sint Maarten.png
+Slovakia.png
+Slovenia.png
+Solomon Islands.png
+Somalia.png
+South Africa.png
+South Georgia.png
+South Korea.png
+South Sudan.png
+Spain.png
+Sri Lanka.png
+St Barthélemy.png
+St Helena.png
+St Kitts and Nevis.png
+St Lucia.png
+St Martin.png
+St Pierre and Miquelon.png
+St Vincent and the Grenadines.png
+Sudan.png
+Suriname.png
+Svalbard and Jan Mayen Islands.png
+Swaziland.png
+Sweden.png
+Switzerland.png
+Syria.png
+Taiwan (Republic of China).png
+Tajikistan.png
+Tanzania.png
+Thailand.png
+Timor-Leste.png
+Togo.png
+Tokelau.png
+Tonga.png
+Trinidad and Tobago.png
+Tunisia.png
+Turkey.png
+Turkmenistan.png
+Turks and Caicos Islands.png
+Tuvalu.png
+Uganda.png
+Ukraine.png
+United Arab Emirates.png
+United Kingdom.png
+United States.png
+Uruguay.png
+Uzbekistan.png
+Vanuatu.png
+Vatican City.png
+Venezuela.png
+Vietnam.png
+Virgin Islands, British.png
+Virgin Islands, U.S..png
+Wales.png
+Wallis and Futuna Islands.png
+Western Sahara.png
+Yemen.png
+Zambia.png
+Zimbabwe.png
+battleship.png
+ClearSans-Bold.ttf
+HelveticaNeuBold.ttf
+segoe-ui-semilight-411.ttf
+words.txt
+button_games
+__init__.py
+battleship_buttons.py
+chess_buttons.py
+connect_four_buttons.py
+country_guess_buttons.py
+lights_out.py
+memory_game.py
+number_slider.py
+reaction_test_buttons.py
+rps_buttons.py
+tictactoe_buttons.py
+twenty_48_buttons.py
+wordle_buttons.py
+__init__.py
+battleship.py
+chess_game.py
+connect_four.py
+country_guess.py
+reaction_test.py
+rps.py
+tictactoe.py
+twenty_48.py
+typeracer.py
+utils.py
+wordle.py
+lang
+lang.en.json
+prodia
+constants.py
+top-gg
+app
+__init__.py
+help.md
+requirements.txt
+server.py
+start.sh
+utils
+__init__.py
+ai_utils.py
+arial.ttf
+config.py
+config_loader.py
+help.py
+paginator.py
+paginators.py
+Tools.py
+.gitignore
+CODE_OF_CONDUCT.md
+config.yml
+example.env
+LICENSE.txt
+main.py
+README.md
+requirements.txt
+Payment Og
+bot
+commands
+buy.js
+generate.js
+index.js
+config
+config.js
+models
+payment.js
+routes
+webhooks.js
+services
+loggerService.js
+notificationService.js
+nowpaymentsService.js
+paypalService.js
+razorpayService.js
+deploy-commands.js
+index.js
+package.json
+package-lock.json
+README.md
+Reference another bot ZyroX-CV2-AIO-With-Dashboard
+ZyroX-CV2-AIO-With-Dashboard-main
+bot
+api
+routes
+__init__.py
+admin.py
+bot.py
+guilds.py
+__init__.py
+db_manager.py
+dependencies.py
+schemas.py
+server.py
+assets
+background
+background.png
+fonts
+minecraft.ttf
+leaderboardlevel.gif
+cogs
+antinuke
+extra events (unused)
+antiemocr.py
+antiemodl.py
+antiemoup.py
+antisticker.py
+antiunban.py
+anti_member_update.py
+antiban.py
+antibotadd.py
+antichcr.py
+antichdl.py
+antichup.py
+antieveryone.py
+antiguild.py
+antiIntegration.py
+antikick.py
+antiprune.py
+antirlcr.py
+antirldl.py
+antirlup.py
+antiwebhook.py
+antiwebhookcr.py
+antiwebhookdl.py
+automod
+anti_emoji_spam.py
+anti_invites.py
+anti_mass_mention.py
+anticaps.py
+antilink.py
+antispam.py
+commands
+afk.py
+ai.py
+anti_unwl.py
+anti_wl.py
+antinuke.py
+automod.py
+autoreact.py
+autoresponder.py
+autorole.py
+Birthday.py
+blackjack.py
+blacklist.py
+block.py
+booster.py
+calc.py
+counting.py
+customrole.py
+dms.py
+Embed.py
+emergency.py
+encryption.py
+extra.py
+extraown.py
+fastgreet.py
+filters.py
+fun.py
+Games.py
+general.py
+giveaway.py
+help.py
+help_backup.txt
+ignore.py
+image.py
+imagine.py
+Invc.py
+j2c.py
+jail.py
+joindm.py
+leveling.py
+leveling_original.py
+logging.py
+map.py
+Media.py
+messages.py
+minecraft.py
+msgpack.py
+music.py
+nightmode.py
+nitro.py
+notify.py
+np.py
+owner.py
+owner2.py
+qr.py
+reactionroles.py
+slots.py
+stats.py
+status.py
+steal.py
+stickymessage.py
+ticket.py
+timer.py
+tracking.py
+translate.py
+vanityroles.py
+verification.py
+voice.py
+welcome.py
+youtube.py
+events
+ai.py
+auto.py
+autoblacklist.py
+autoreact.py
+autorole.py
+Errors.py
+greet2.py
+mention.py
+mentionold.txt
+on_guild.py
+react.py
+stickymessage.py
+moderation
+ban.py
+ban.txt
+hide.py
+hide.txt
+kick.py
+kick.txt
+lock.py
+message.py
+moderation.py
+Moderation.tar
+role.py
+snipe.py
+snipe.txt
+timeout.py
+topcheck.py
+unban.py
+unhide.py
+unhide.txt
+unlock.py
+unmute.py
+warn.py
+zyrox
+ai.py
+antinuke.py
+automod.py
+birth.py
+booster.py
+counting.py
+encryption.py
+extra.py
+fun.py
+games.py
+general.py
+giveaway.py
+ignore.py
+inviteTracker.py
+j2c.py
+joindm.py
+leveling.py
+logging.py
+mc.py
+moderation.py
+music.py
+server.py
+sticky.py
+ticket.py
+vanity.py
+verify.py
+voice.py
+welcome.py
+__init__.py
+core
+__init__.py
+Cog.py
+Context.py
+zyrox.py
+data
+cards
+10C.png
+10D.png
+10H.png
+10S.png
+2C.png
+2D.png
+2H.png
+2S.png
+3C.png
+3D.png
+3H.png
+3S.png
+4C.png
+4D.png
+4H.png
+4S.png
+5C.png
+5D.png
+5H.png
+5S.png
+6C.png
+6D.png
+6H.png
+6S.png
+7C.png
+7D.png
+7H.png
+7S.png
+8C.png
+8D.png
+8H.png
+8S.png
+9C.png
+9D.png
+9H.png
+9S.png
+AC.png
+aces.png
+AD.png
+AH.png
+AS.png
+JC.png
+JD.png
+JH.png
+JS.png
+KC.png
+KD.png
+KH.png
+KS.png
+QC.png
+QD.png
+QH.png
+QS.png
+red_back.png
+table.png
+pictures
+album_image.png
+mydog.jpg
+player.png
+slot-face.png
+slot-reel.png
+spotify.png
+spotify_card_output.png
+table.png
+ship
+font.ttf
+Template.png
+tmp_ship.png
+Tmpl_fill.png
+1147899646602121216.png
+500293365494054932.png
+952846045124120607.png
+db
+_db.py
+admin_config.db
+afk.db
+ai_data.db
+anti.db
+automod.db
+autoreact.db
+autoresponder.db
+autorole.db
+badges.db
+block.db
+blword.db
+boost.db
+counting.json
+customrole.db
+emergency.db
+fastgreet.db
+giveaways.db
+ignore.db
+invc.db
+invite.db
+jail.db
+leveling.db
+media.db
+messages.db
+minecraft.db
+notify.db
+np.db
+prefix.db
+stats.db
+stickymessages.db
+ticket.db
+ticket.db-journal
+topcheck.db
+vanity.db
+verification.db
+warn.db
+welcome.db
+games
+assets
+2048-emoji-asset-examples
+0.png
+1024.png
+128.png
+16.png
+2.png
+2048.png
+256.png
+32.png
+4.png
+4096.png
+512.png
+64.png
+8.png
+8192.png
+country-data
+Afghanistan.png
+Albania.png
+Algeria.png
+American Samoa.png
+Andorra.png
+Angola.png
+Anguilla.png
+Antarctica.png
+Antigua and Barbuda.png
+Argentina.png
+Armenia.png
+Aruba.png
+Australia.png
+Austria.png
+Azerbaijan.png
+Bahamas.png
+Bahrain.png
+Bangladesh.png
+Barbados.png
+Belarus.png
+Belgium.png
+Belize.png
+Benin.png
+Bermuda.png
+Bhutan.png
+Bolivia.png
+Bosnia.png
+Botswana.png
+Bouvet Island.png
+Brazil.png
+British Indian Ocean Territory.png
+Brunei.png
+Bulgaria.png
+Burkina Faso.png
+Burundi.png
+Cambodia.png
+Cameroon.png
+Canada.png
+Cape Verde.png
+Cayman Islands.png
+Central African Republic.png
+Chad.png
+Chile.png
+China.png
+Christmas Island.png
+Cocos Islands.png
+Colombia.png
+Comoros.png
+Congo.png
+Cook Islands.png
+Costa Rica.png
+Cote D'Ivoire.png
+Croatia.png
+Cuba.png
+Cyprus.png
+Czech Republic.png
+Democratic Republic of Congo.png
+Denmark.png
+Djibouti.png
+Dominica.png
+Dominican Republic.png
+Ecuador.png
+Egypt.png
+El Salvador.png
+Equatorial Guinea.png
+Eritrea.png
+Estonia.png
+Ethiopia.png
+Falkland Islands.png
+Faroe Islands.png
+Fiji.png
+Finland.png
+France.png
+French Guiana.png
+French Polynesia.png
+French Southern Territories.png
+Gabon.png
+Gambia.png
+Georgia.png
+Germany.png
+Ghana.png
+Gibraltar.png
+Greece.png
+Greenland.png
+Grenada.png
+Guadeloupe.png
+Guam.png
+Guatemala.png
+Guinea.png
+Guinea-Bissau.png
+Guyana.png
+Haiti.png
+Heard Island and Mcdonald Islands.png
+Honduras.png
+Hong Kong.png
+Hungary.png
+Iceland.png
+India.png
+Indonesia.png
+Iran.png
+Iraq.png
+Ireland.png
+Israel.png
+Italy.png
+Jamaica.png
+Japan.png
+Jordan.png
+Kazakhstan.png
+Kenya.png
+Kiribati.png
+Kuwait.png
+Kyrgyzstan.png
+Laos.png
+Latvia.png
+Lebanon.png
+Lesotho.png
+Liberia.png
+Libya.png
+Liechtenstein.png
+Lithuania.png
+Luxembourg.png
+Macao.png
+Macedonia.png
+Madagascar.png
+Malawi.png
+Malaysia.png
+Maldives.png
+Mali.png
+Malta.png
+Martinique.png
+Mauritania.png
+Mauritius.png
+Mayotte.png
+Mexico.png
+Moldova.png
+Monaco.png
+Mongolia.png
+Montserrat.png
+Morocco.png
+Mozambique.png
+Myanmar.png
+Namibia.png
+Nauru.png
+Nepal.png
+Netherlands.png
+New Caledonia.png
+New Zealand.png
+Nicaragua.png
+Niger.png
+Nigeria.png
+Niue.png
+Norfolk Island.png
+North Korea.png
+Norway.png
+Oman.png
+Pakistan.png
+Palau.png
+Panama.png
+Papua New Guinea.png
+Paraguay.png
+Peru.png
+Philippines.png
+Pitcairn.png
+Poland.png
+Portugal.png
+Puerto Rico.png
+Qatar.png
+Reunion.png
+Romania.png
+Russia.png
+Rwanda.png
+Samoa.png
+San Marino.png
+Sao Tome and Principe.png
+Saudi Arabia.png
+Senegal.png
+Seychelles.png
+Sierra Leone.png
+Singapore.png
+Slovakia.png
+Slovenia.png
+Solomon Islands.png
+Somalia.png
+South Africa.png
+South Georgia.png
+South Korea.png
+Spain.png
+Sri Lanka.png
+St Helena.png
+St Kitts and Nevis.png
+St Lucia.png
+St Pierre and Miquelon.png
+St Vincent and the Grenadines.png
+Sudan.png
+Suriname.png
+Svalbard and Jan Mayen.png
+Swaziland.png
+Sweden.png
+Switzerland.png
+Syria.png
+Taiwan.png
+Tajikistan.png
+tanzania.png
+Thailand.png
+Timor-Leste.png
+Togo.png
+Tokelau.png
+Tonga.png
+Trinidad and Tobago.png
+Tunisia.png
+Turkey.png
+Turkmenistan.png
+Turks and Caicos Islands.png
+Uganda.png
+Ukraine.png
+United Arab Emirates.png
+United Kingdom.png
+United States.png
+Uruguay.png
+Uzbekistan.png
+Vanuatu.png
+Vatican City.png
+Venezuela.png
+Vietnam.png
+Virgin Islands, British.png
+Virgin Islands, U.S..png
+Wallis and Futuna.png
+Western Sahara.png
+Yemen.png
+Zambia.png
+Zimbabwe.png
+country-flags
+land Islands.png
+Afghanistan.png
+Albania.png
+Algeria.png
+American Samoa.png
+Andorra.png
+Angola.png
+Anguilla.png
+Antarctica.png
+Antigua and Barbuda.png
+Argentina.png
+Armenia.png
+Aruba.png
+Australia.png
+Austria.png
+Azerbaijan.png
+Bahamas.png
+Bahrain.png
+Bangladesh.png
+Barbados.png
+Belarus.png
+Belgium.png
+Belize.png
+Benin.png
+Bermuda.png
+Bhutan.png
+Bolivia.png
+Bosnia.png
+Botswana.png
+Bouvet Island.png
+Brazil.png
+British Indian Ocean Territory.png
+Brunei.png
+Bulgaria.png
+Burkina Faso.png
+Burundi.png
+Cambodia.png
+Cameroon.png
+Canada.png
+Cape Verde.png
+Cayman Islands.png
+Central African Republic.png
+Chad.png
+Chile.png
+China.png
+Christmas Island.png
+Cocos.png
+Colombia.png
+Comoros.png
+Congo.png
+Cook Islands.png
+Costa Rica.png
+Cote d'Ivoire.png
+Croatia.png
+Cuba.png
+Curacao.png
+Cyprus.png
+Czech Republic.png
+Democratic Republic of Congo.png
+Denmark.png
+Djibouti.png
+Dominica.png
+Dominican Republic.png
+Ecuador.png
+Egypt.png
+El Salvador.png
+England.png
+Equatorial Guinea.png
+Eritrea.png
+Estonia.png
+Ethiopia.png
+Europe.png
+Falkland Islands.png
+Faroe Islands.png
+Fiji.png
+Finland.png
+France.png
+French Guiana.png
+French Polynesia.png
+French Southern Territories.png
+Gabon.png
+Gambia.png
+Georgia.png
+Germany.png
+Ghana.png
+Gibraltar.png
+Greece.png
+Greenland.png
+Grenada.png
+Guadeloupe.png
+Guam.png
+Guatemala.png
+Guernsey.png
+Guinea.png
+Guinea-Bissau.png
+Guyana.png
+Haiti.png
+Heard Island and McDonald Islands.png
+Honduras.png
+Hong Kong.png
+Hungary.png
+Iceland.png
+India.png
+Indonesia.png
+Iran.png
+Iraq.png
+Ireland.png
+Isle of Man.png
+Israel.png
+Italy.png
+Jamaica.png
+Japan.png
+Jersey.png
+Jordan.png
+Kazakhstan.png
+Kenya.png
+Kiribati.png
+Kosovo.png
+Kuwait.png
+Kyrgyzstan.png
+Laos.png
+Latvia.png
+Lebanon.png
+Lesotho.png
+Liberia.png
+Libya.png
+Liechtenstein.png
+Lithuania.png
+Luxembourg.png
+Macao.png
+Madagascar.png
+Malawi.png
+Malaysia.png
+Maldives.png
+Mali.png
+Malta.png
+Marshall Islands.png
+Martinique.png
+Mauritania.png
+Mauritius.png
+Mayotte.png
+Mexico.png
+Micronesia.png
+Moldova.png
+Monaco.png
+Mongolia.png
+Montenegro.png
+Montserrat.png
+Morocco.png
+Mozambique.png
+Myanmar.png
+Namibia.png
+Nauru.png
+Nepal.png
+Netherlands.png
+New Caledonia.png
+New Zealand.png
+Nicaragua.png
+Niger.png
+Nigeria.png
+Niue.png
+Norfolk Island.png
+North Korea.png
+North Macedonia.png
+Northern Ireland.png
+Northern Mariana Islands.png
+Norway.png
+Oman.png
+Pakistan.png
+Palau.png
+Palestine.png
+Panama.png
+Papua New Guinea.png
+Paraguay.png
+Peru.png
+Philippines.png
+Pitcairn.png
+Poland.png
+Portugal.png
+Puerto Rico.png
+Qatar.png
+Runion.png
+Romania.png
+Russia.png
+Rwanda.png
+Samoa.png
+San Marino.png
+Sao Tome and Principe.png
+Saudi Arabia.png
+Scotland.png
+Senegal.png
+Serbia.png
+Seychelles.png
+Sierra Leone.png
+Singapore.png
+Sint Maarten.png
+Slovakia.png
+Slovenia.png
+Solomon Islands.png
+Somalia.png
+South Africa.png
+South Georgia.png
+South Korea.png
+South Sudan.png
+Spain.png
+Sri Lanka.png
+St Barthlemy.png
+St Helena.png
+St Kitts and Nevis.png
+St Lucia.png
+St Martin.png
+St Pierre and Miquelon.png
+St Vincent and the Grenadines.png
+Sudan.png
+Suriname.png
+Svalbard and Jan Mayen Islands.png
+Swaziland.png
+Sweden.png
+Switzerland.png
+Syria.png
+Taiwan (Republic of China).png
+Tajikistan.png
+Tanzania.png
+Thailand.png
+Timor-Leste.png
+Togo.png
+Tokelau.png
+Tonga.png
+Trinidad and Tobago.png
+Tunisia.png
+Turkey.png
+Turkmenistan.png
+Turks and Caicos Islands.png
+Tuvalu.png
+Uganda.png
+Ukraine.png
+United Arab Emirates.png
+United Kingdom.png
+United States.png
+Uruguay.png
+Uzbekistan.png
+Vanuatu.png
+Vatican City.png
+Venezuela.png
+Vietnam.png
+Virgin Islands, British.png
+Virgin Islands, U.S..png
+Wales.png
+Wallis and Futuna Islands.png
+Western Sahara.png
+Yemen.png
+Zambia.png
+Zimbabwe.png
+battleship.png
+ClearSans-Bold.ttf
+HelveticaNeuBold.ttf
+segoe-ui-semilight-411.ttf
+words.txt
+button_games
+__init__.py
+battleship_buttons.py
+chess_buttons.py
+connect_four_buttons.py
+country_guess_buttons.py
+lights_out.py
+memory_game.py
+number_slider.py
+reaction_test_buttons.py
+rps_buttons.py
+tictactoe_buttons.py
+twenty_48_buttons.py
+wordle_buttons.py
+__init__.py
+battleship.py
+chess_game.py
+connect_four.py
+country_guess.py
+reaction_test.py
+rps.py
+tictactoe.py
+twenty_48.py
+typeracer.py
+utils.py
+wordle.py
+jsondb
+birthdays.json
+logging_config.json
+lang
+lang.en.json
+utils
+__init__.py
+ai_utils.py
+arial.ttf
+config.py
+config_loader.py
+cv2.py
+emoji.py
+help.py
+paginator.py
+paginators.py
+sync_emojis.py
+Tools.py
+tunnel.py
+.env.example
+CodeX.py
+config.yml
+j2c_data.db
+LICENSE
+README.md
+requirements.txt
+rr.db
+dashboard
+app
+api
+auth
+[...nextauth]
+route.ts
+dashboard
+admin
+page.tsx
+guild
+[guildId]
+antinuke
+page.tsx
+automod
+page.tsx
+autoreact
+page.tsx
+autorole
+page.tsx
+customroles
+page.tsx
+invcrole
+page.tsx
+invites
+page.tsx
+j2c
+page.tsx
+joindm
+page.tsx
+leveling
+leaderboard
+page.tsx
+page.tsx
+logging
+page.tsx
+reactionroles
+page.tsx
+settings
+page.tsx
+tickets
+page.tsx
+tracking
+page.tsx
+vanityroles
+page.tsx
+verification
+page.tsx
+welcome
+page.tsx
+layout.tsx
+loading.tsx
+page.tsx
+guilds
+page.tsx
+error.tsx
+layout.tsx
+loading.tsx
+page.tsx
+docs
+page.tsx
+privacy
+page.tsx
+terms
+page.tsx
+globals.css
+layout.tsx
+page.tsx
+components
+dashboard
+admin-content.tsx
+antinuke-form.tsx
+automod-form.tsx
+autorole-form.tsx
+customroles-form.tsx
+form-elements.tsx
+j2c-form.tsx
+leveling-form.tsx
+logging-form.tsx
+metric-card.tsx
+page-header.tsx
+reactionroles-form.tsx
+server-card.tsx
+settings-form.tsx
+tickets-form.tsx
+vanityrole-form.tsx
+verification-form.tsx
+welcome-form.tsx
+ui
+button.tsx
+card.tsx
+input.tsx
+label.tsx
+select.tsx
+sonner.tsx
+switch.tsx
+table.tsx
+textarea.tsx
+auth-provider.tsx
+guild-tabs.tsx
+hooks
+use-auth.ts
+lib
+api.ts
+auth.ts
+utils.ts
+types
+api.ts
+index.ts
+next-auth.d.ts
+.env.example
+.eslintrc.json
+LICENSE
+next.config.js
+next.config.mjs
+next-env.d.ts
+package.json
+postcss.config.mjs
+README.md
+tailwind.config.ts
+tsconfig.json
+tsconfig.tsbuildinfo
+.gitignore
+LICENSE
+README.md
+src
+commands
+Antinuke
+antinuke.js
+extraowner.js
+whitelist.js
+Automations
+afk.js
+autoreact.js
+autoresponder.js
+autorole.js
+greet.js
+media.js
+notify.js
+vcrole.js
+Automod
+automod.js
+Config
+247.js
+djrole.js
+ignore.js
+prefix.js
+Filters
+3d.js
+alien.js
+ambient.js
+bass.js
+bassboost.js
+chill.js
+china.js
+chipmunk.js
+clearfilters.js
+dance.js
+darthvader.js
+daycore.js
+doubletime.js
+filter.js
+haunted.js
+lofi.js
+muffled.js
+nightcore.js
+reset.js
+slowed.js
+soft.js
+softfocus.js
+softguitar.js
+space.js
+underwater.js
+warmpad.js
+Fun And Games
+brainrate.js
+coinflip.js
+cuddle.js
+cute.js
+dare.js
+dumb.js
+genius.js
+gif.js
+horny.js
+howgay.js
+howhot.js
+hug.js
+iq.js
+kill.js
+kiss.js
+lesbian.js
+pat.js
+roast.js
+rps.js
+simp.js
+slap.js
+tickle.js
+tictactoe.js
+toxic.js
+truth.js
+Giveaways
+gend.js
+giveaways.js
+glist.js
+greroll.js
+gstart.js
+Info
+avatar.js
+banner.js
+birthday.js
+boostcount.js
+channelinfo.js
+component_v1_ping.js
+embed.js
+github.js
+hash.js
+help.js
+helpv2.js
+invite.js
+iplookup.js
+list.js
+map.js
+membercount.js
+node-status.js
+Noprefixstatus.js
+partner.js
+ping.js
+poll.js
+pr.js
+roleinfo.js
+serverCount.js
+serverinfo.js
+stats.js
+status.js
+steal.js
+support.js
+timer.js
+translate.js
+uptime.js
+urban.js
+userinfo.js
+vcinfo.js
+vote.js
+Logging
+logging.js
+Moderation
+ban.js
+hide.js
+kick.js
+lock.js
+nuke.js
+role.js
+slowmode.js
+snipe.js
+timeout.js
+unban.js
+unmute.js
+warn.js
+Music
+autoplay.js
+back.js
+clear.js
+disconnect.js
+join.js
+loop.js
+lyrics.js
+now.js
+pause.js
+play_with queue playlist.js
+queue.js
+remove.js
+replay.js
+resume.js
+search.js
+shuffle.js
+skip.js
+stop.js
+volume.js
+Owner
+add-badge.js
+blacklistserver.js
+blacklistuser.js
+eval.js
+free np.js
+leaveserver.js
+Link.js
+List.js
+noprefix.js
+reload.js
+remove-badge.js
+Payments
+payid.js
+payqr.js
+paysetup.js
+Playlist
+addsong.js
+createplaylist.js
+deleteplaylist.js
+listsongs.js
+playlistimport.js
+playlistmove.js
+pmix.js
+removesong.js
+Premium
+delpremium.js
+noprefixreq.js
+premium.js
+premiumguild.js
+premiumstatus.js
+Purge
+purge.js
+purgeall.js
+purgebots.js
+purgedits.js
+purgeembeds.js
+purgeimages.js
+purgelinks.js
+purgelong.js
+purgelowercase.js
+purgementions.js
+purgepins.js
+purgereactions.js
+purgeshort.js
+purgespoilers.js
+purgesystem.js
+purgetts.js
+purgeuppercase.js
+purgeuser.js
+Server
+botappearance.js
+Spotify
+.gitkeep
+Tickets
+ticket.js
+Verification
+verification.js
+config
+config.js
+emoji.js
+latest_config.js
+console
+designerConsole.js
+events
+antinuke.js
+automations.js
+automod.js
+interactionCreate.js
+Join logs.js
+left log.js
+logging.js
+memberjoin.js
+messageCreate.js
+playerEvents.js
+playerStart.js
+ready.js
+snipe.js
+tickets.js
+vcstatus.js
+verification.js
+handlers
+buttonHandler.js
+command.js
+event.js
+node.js
+nodeRecovery.js
+player.js
+PremiumExpiry.js
+rejoin247.js
+setupControls.js
+setupQueue.js
+shardLogger.js
+slashManager.js
+ticketVerifyHandler.js
+Interactions
+musicButtons.js
+models
+AfkSchema.js
+AntinukeSchema.js
+AutomodSchema.js
+AutoreactSchema.js
+AutoresponderSchema.js
+AutoroleSchema.js
+BadgeSchema.js
+Birthday.js
+BlacklistServerSchema.js
+BlacklistUserSchema.js
+DjroleSchema.js
+GiveawaySchema.js
+GreetSchema.js
+GuildAppearance.js
+IgnoreChannelSchema.js
+LoggingSchema.js
+MediaSchema.js
+MemberJoinDM.js
+NoPrefixRedemption.js
+NoPrefixSchema.js
+NotifySchema.js
+playlist.js
+PrefixSchema.js
+PremiumGuildSchema.js
+reconnect.js
+RestrictionSchema.js
+SetupPlayerSchema.js
+SetupSchema.js
+sharedPlaylist.js
+Ticket.js
+TicketCategory.js
+TicketConfig.js
+UserPayment.js
+VcroleSchema.js
+vcstats.js
+VerificationConfig.js
+VerificationLog.js
+WarnSchema.js
+structure
+client.js
+formatDuration.js
+util.js
+utils
+antinuke.js
+automationHelpers.js
+automod.js
+birthdays.js
+filterEngine.js
+fun.js
+funapi.js
+giveaways.js
+guildAppearance.js
+hasNoPrefix.js
+lavalink.js
+loggingEngine.js
+moderation.js
+paymentLog.js
+playerControls.js
+playlistManager.js
+tickets.js
+trialPanels.js
+upiQr.js
+verification.js
+Baaz.js
+deploySlash.js
+Elyxa.js
+index.js
+.env
+package.json
+package-lock.json

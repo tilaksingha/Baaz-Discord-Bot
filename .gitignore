@@ -1,0 +1,181 @@
+# =============================================================================
+# BAAZ v2.0 — Root .gitignore
+# Security-first: secrets, credentials, and generated artifacts are excluded.
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# 1. Secrets and credentials (NEVER commit)
+# ---------------------------------------------------------------------------
+.env
+.env.*
+.env.local
+.env.*.local
+example.env
+.env.example
+*.env
+secrets.yml
+secret.yml
+*.pem
+*.key
+*.key.pem
+*.cert
+*.crt
+*.pfx
+*.p12
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.ssh/
+credential*
+*credential*
+*secret*
+*password*
+
+# Discord / bot tokens and environment credential files (any name containing these)
+*token*
+*oauth*
+env_*.txt
+env_original.txt
+env_test.txt
+
+# Note: webhookCmd.js is legitimate source and is NOT ignored here.
+
+# ---------------------------------------------------------------------------
+# 2. Node.js / npm
+# ---------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.nuxt
+.next/
+out/
+build/
+dist/
+.babel-cache/
+.eslintcache
+*.tsbuildinfo
+coverage/
+.nyc_output/
+
+# Note: package-lock.json is intentionally tracked for reproducible installs.
+
+# ---------------------------------------------------------------------------
+# 3. Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.dist-info/
+*.whl
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+.pdm.toml
+__pypackages__/
+.python-version
+venv/
+.venv/
+env/
+ENV/
+venv.bak/
+env.bak/
+
+# ---------------------------------------------------------------------------
+# 4. Java / Lavalink (from New Private Production LavaLink Source)
+# ---------------------------------------------------------------------------
+*.jar
+*.class
+*.war
+*.ear
+Lavalink.jar
+plugins/*.jar
+target/
+bin/
+tmp/
+temp/
+heapdump.hprof
+*.hprof
+
+# ---------------------------------------------------------------------------
+# 5. Logs and runtime data
+# ---------------------------------------------------------------------------
+*.log
+logs/
+*.ldb
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.dump
+*.db
+
+# ---------------------------------------------------------------------------
+# 6. Archives, backups, and large binary assets
+# ---------------------------------------------------------------------------
+*.tar.gz
+*.tgz
+*.zip
+*.rar
+*.7z
+*.gz
+*.bak
+*.backup
+*.orig
+*.rej
+
+# ---------------------------------------------------------------------------
+# 7. IDE and editor state
+# ---------------------------------------------------------------------------
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------------------------------------------------------------------
+# 8. Version control metadata (nested repo internals)
+# ---------------------------------------------------------------------------
+.git/
+# Root .gitignore is intentionally tracked; do not ignore it.
+
+# ---------------------------------------------------------------------------
+# 9. Misc temporary / generated files
+# ---------------------------------------------------------------------------
+*.tmp
+*.temp
+*.cache
+.cache/
+.sass-cache/

@@ -1,0 +1,44 @@
+{
+  "token": "MTU1MDkyOTQ3ODczMjIxODQ3MA.G4-t48.BlqbKQtJMRk9snxyKucJ5ZDlMqVZ9ZFA0KozJQ",
+  "prefix": ".",
+  "ownerID": [
+    "1529040843074175090",
+    "1411235548315779113"
+  ],
+  "mongourl": "mongodb+srv://afkkteambusiness_db_user:Dhairya20924@cluster0.pup4xv1.mongodb.net/?appName=Cluster0",
+  "mongo_uri": "mongodb+srv://afkkteambusiness_db_user:Dhairya20924@cluster0.pup4xv1.mongodb.net/?appName=Cluster0",
+  "SpotifyID": "6b3054b313df4eceac1f6ef6f8d2c77f",
+  "SpotifySecret": "df1f49ba628f485e8f9f6ba842c71a9e",
+  "LastFmKey": "892ec4bdf3b1ea3aa74353988aaa4ee1",
+  "LastFmSecret": "ac670032b9e8f4f96734e8f413b9488c",
+  "color": "#D4AF37",
+  "join_leave_channel": "1551515495298105394",
+  "error_logs_channel": "1551515657957281893",
+  "noprefix_claim_channel": "1548376259942289458",
+  "node_source": "spsearch",
+  "links": {
+    "support": "https://discord.gg/rRT8nSKVya",
+    "invite": "https://discord.com/oauth2/authorize?client_id=1546521720121462885&permissions=4785214433128000&integration_type=0&scope=bot",
+    "guild": "https://discord.gg/rRT8nSKVya"
+  },
+  "Webhooks": {},
+  "nodes": [
+    {
+      "name": "maxxlavalink",
+      "url": "node.ivanadevelopment.bond:2333",
+      "auth": "maxxneverhurtyou",
+      "secure": false
+    }
+  ],
+  "node_options": {
+    "moveOnDisconnect": true,
+    "resume": true,
+    "resumeTimeout": 60,
+    "resumeByLibrary": true,
+    "reconnectTries": 15,
+    "reconnectInterval": 10,
+    "restTimeout": 60000,
+    "voiceConnectionTimeout": 30000,
+    "userAgent": "Beat"
+  }
+}

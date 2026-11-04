@@ -1,0 +1,121 @@
+const { EmbedBuilder, SlashCommandBuilder } = require("discord.js");
+
+module.exports = {
+  slashDisabled: true, // TEMPORARILY REMOVED-SLASH (consolidated into /filter + /clearfilters) — prefix run kept
+  name: "alienvibes",
+  aliases: ["alien", "space"],
+  description: "Toggle the Alien Vibes filter for the current song.",
+  category: "Filters",
+  cooldown: 5,
+  inVc: true,
+  sameVc: true,
+  dj: true,
+  premium: true,
+
+  run: async (client, message, args, prefix, player) => {
+    // Delegated to unified filter engine (single-mode, Riffy REST path). Prefix kept for compat.
+    return require("./filter").run(client, message, ["alienvibes"].concat(args.slice(1)), prefix, player);
+  },
+
+  // ---------- slash path ----------
+  data: new SlashCommandBuilder()
+    .setName("alienvibes")
+    .setDescription("Toggle the Alien Vibes filter for the current song."),
+
+  slashRun: async (client, interaction, player) => {
+    await interaction.deferReply();
+    // 🛡� 1. Ensure there's a player
+    if (!player) {
+      const embed = new EmbedBuilder()
+        .setColor(client.config.color)
+        .setDescription("<:icons_cross:1466118143301652584> | No player found in this guild!");
+      return interaction.editReply({ embeds: [embed] });
+    }
+
+    try {
+      // 🛡� 2. Ensure player.filters is defined
+      if (!player.filters) player.filters = {};
+
+      // 🎛� 3. Determine if the filter is already active
+      const isActive =
+        player.filters.timescale?.speed === 1.2 &&
+        player.filters.timescale?.pitch === 1.8 &&
+        player.filters.vibrato?.frequency === 10.0;
+
+      // 🧩 4. Prepare the Lavalink-compatible filter payload
+      const filterData = {
+        op: "filters",
+        guildId: interaction.guild.id, // ✅ Lavalink v4 uses camelCase: guildId
+        timescale: isActive
+          ? { speed: 1.0, pitch: 1.0, rate: 1.0 }
+          : { speed: 1.2, pitch: 1.8, rate: 1.0 },
+        vibrato: isActive
+          ? { frequency: 0.0, depth: 0.0 }
+          : { frequency: 10.0, depth: 0.6 },
+        echo: isActive
+          ? { delay: 0.0, decay: 0.0 }
+          : { delay: 0.4, decay: 0.8 },
+      };
+
+      // 🚀 5. Send filters safely to Lavalink / Riffy
+      let sent = false;
+      if (player.node && typeof player.node.send === "function") {
+        await player.node.send(filterData);
+        sent = true;
+      } else if (client.manager && typeof client.manager.send === "function") {
+        await client.manager.send(filterData);
+        sent = true;
+      } else if (client.riffy?.send && typeof client.riffy.send === "function") {
+        // ✅ Patch: wrap packet to match Riffy expectations
+        await client.riffy.send({ d: { guild_id: interaction.guild.id }, ...filterData });
+        sent = true;
+      }
+
+      if (!sent) throw new Error("No valid Lavalink node or send() function found.");
+
+      // 🧠 6. Cache applied filters locally
+      player.filters = {
+        ...player.filters,
+        timescale: filterData.timescale,
+        vibrato: filterData.vibrato,
+        echo: filterData.echo,
+      };
+
+      // 🎧 7. Reapply filter immediately
+      player.pause(true);
+      await delay(200);
+      player.pause(false);
+
+      // 🖼� 8. Send success embed
+      const embed = new EmbedBuilder()
+        .setColor(client.color)
+        .setDescription(
+          isActive
+            ? "<:icons_cross:1466118143301652584> | **Alien Vibes disabled.** Back to normal audio."
+            : "<:check:1466333427304497153> | **Alien Vibes enabled!** Enjoy the cosmic sound."
+        )
+        .setFooter({
+          text: `Requested by ${interaction.user.tag}`,
+          iconURL: interaction.user.displayAvatarURL(),
+        })
+        .setTimestamp();
+
+      return interaction.editReply({ embeds: [embed] });
+
+    } catch (err) {
+      console.error("[FILTER] AlienVibes error:", err);
+      const embed = new EmbedBuilder()
+        .setColor("Red")
+        .setDescription(
+          "<:icons_cross:1466118143301652584> | Failed to toggle Alien Vibes filter. Lavalink node may be offline or misconfigured."
+        );
+      return interaction.editReply({ embeds: [embed] });
+    }
+  
+  },
+};
+
+// �� Utility delay function
+function delay(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}

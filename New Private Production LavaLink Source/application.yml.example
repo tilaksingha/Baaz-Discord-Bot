@@ -1,0 +1,123 @@
+# application.yml.example — BAAZ Private Production Lavalink v4
+#
+# Copy this file to `application.yml` and fill in the required values.
+# NEVER commit `application.yml` or any file containing real passwords/tokens.
+# All secret-bearing keys are sourced from environment variables; this example
+# contains placeholders only.
+
+server:
+  # Bind address — 0.0.0.0 listens on all interfaces. Restrict to 127.0.0.1
+  # if the bot and Lavalink run on the same host and no external access is needed.
+  address: "${LAVALINK_BIND_ADDRESS:0.0.0.0}"
+
+  # Port — change to match your Pterodactyl allocated port.
+  port: "${LAVALINK_PORT:2333}"
+
+  # Authentication password — REQUIRED. Set via LAVALINK_PASSWORD env var.
+  # Never hardcode a password here. Generate a strong password at deployment time.
+  password: "${LAVALINK_PASSWORD:CHANGE_ME}"
+
+  # CORS — keep restrictive. Only origins that need to call the REST API.
+  cors:
+    allowed-origin: "${LAVALINK_CORS_ORIGIN:*}"
+    allowed-methods:
+      - GET
+      - OPTIONS
+    allowed-headers:
+      - Origin
+      - Content-Type
+      - Accept
+
+  # Audio sources enabled in Lavalink core.
+  # YouTube is disabled here because the youtube-source plugin provides it.
+  sources:
+    youtube: false
+    bandcamp: true
+    soundcloud: true
+    twitch: true
+    vimeo: true
+    nico: true
+    # HTTP source: keeping this enabled without a reverse proxy could expose
+    # the server's IP address. Disable if you do not need direct URL playback.
+    http: true
+
+# Lavalink core + plugin declarations
+lavalink:
+  # Plugins are downloaded automatically from the default repository
+  # (https://maven.lavalink.dev/releases) unless a custom repository is set.
+  plugins:
+    # --- YouTube source plugin (replaces deprecated built-in YouTube source) ---
+    # Upstream: https://github.com/lavalink-devs/youtube-source
+    - dependency: "dev.lavalink.youtube:youtube-plugin:1.18.2"
+      snapshot: false
+
+    # --- LavaSrc plugin (Spotify / Apple Music / Deezer metadata + track resolution) ---
+    # Upstream: https://github.com/topi314/LavaSrc
+    # Spotify resolution uses another supported audio source (e.g. YouTube) —
+    # it does NOT play protected Spotify audio directly.
+    # Version 4.8.3 matches the active application.yml. Verified compatible with
+    # Lavalink 4.2.2 and Java 21; Maven coordinates valid at maven.lavalink.dev/releases.
+    # Changelog 4.8.2→4.8.3: Spotify playlist API endpoint /tracks → /items.
+    # No configuration migration required (same dependency format).
+    - dependency: "com.github.topi314.lavasrc:lavasrc-plugin:4.8.3"
+      repository: "https://maven.lavalink.dev/releases"
+      snapshot: false
+
+# --- Plugin runtime configuration (youtube + lavasrc under ONE 'plugins' key) ---
+# NOTE: A single YAML file must have exactly one top-level 'plugins:' key.
+# Multiple 'plugins:' keys cause the later one to overwrite the earlier one.
+plugins:
+  # ---- YouTube source plugin ----
+  # Supported clients (as of youtube-source 1.18.2).
+  #   WEB, WEB_REMIX, ANDROID_MUSIC, TVHTML5_SIMPLY, ANDROID_VR, WEB_EMBEDDED_PLAYER
+  # Note: TVHTML5EMBEDDED was removed in 1.18.2. TVHTML5 fails to resolve on
+  # some hosts and is omitted here. MUSIC/WEBEMBEDDED are superseded by
+  # WEB_REMIX/WEB_EMBEDDED_PLAYER.
+  youtube:
+    clients:
+      - WEB
+      - WEB_REMIX
+      - ANDROID_MUSIC
+      - TVHTML5_SIMPLY
+      - ANDROID_VR
+      - WEB_EMBEDDED_PLAYER
+
+  # ---- LavaSrc plugin configuration (Spotify / Apple Music / Deezer) ----
+  lavasrc:
+    # Spotify client credentials — optional. Required only for Spotify track
+    # metadata resolution. Set via env vars; never hardcode.
+    spotify:
+      clientId: "${SPOTIFY_CLIENT_ID:}"
+      clientSecret: "${SPOTIFY_CLIENT_SECRET:}"
+
+    # Providers used to resolve Spotify/Apple Music/Deezer tracks to another
+    # supported source (default: YouTube search). Each provider is tried in order.
+    providers:
+      - "ytsearch:\"%ISRC%\""
+      - "ytmsearch:\"%ISRC%\""
+      - "scsearch:\"%ISRC%\""
+
+    # Which LavaSrc sources to enable.
+    sources:
+      spotify: true
+      applemusic: false
+      deezer: false
+      yandexmusic: false
+
+# --- Logging ---
+# Lavalink uses Spring Boot logging. Logs are written to console and (optionally) file.
+# Pterodactyl captures stdout/stderr; file logging is retained locally and
+# subject to the host's disk/log-retention policy.
+logging:
+  file:
+    name: "${LAVALINK_LOG_PATH:./logs/lavalink.log}"
+    max-size: 10MB
+    max-history: 30
+  level:
+    root: INFO
+    lavalink: INFO
+    # Set to DEBUG temporarily for troubleshooting source-resolution issues:
+    # lavalink:
+    #   plugins:
+    #     youtube: DEBUG
+    #     lavasrc: DEBUG

@@ -12,6 +12,8 @@
 .env.*.local
 example.env
 .env.example
+# Root .env.example is a tracked template (documentation only, no secrets).
+!.env.example
 *.env
 secrets.yml
 secret.yml
